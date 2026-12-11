@@ -1,0 +1,30 @@
+编号,分类,采购状态,物料,推荐厂牌/完整型号,关键规格,装机用量,建议购买量（含备件）,可复制采购搜索词,渠道/来源链接,验收与替代限制
+U1,电子件,按料号采购,主控模块,Seeed Studio XIAO nRF52840 / 102010448,普通非Sense非Plus；未焊排针；USB-C,1块,1块,XIAO nRF52840 102010448 普通版,https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html,参考官方v15外形；核对实物USB口面；不换其他XIAO系列
+K1-K4,电子件,按料号采购；首件试配,MX机械轴,首选 CHERRY MX2A RED / MX2A-L1NN,3针；面板卡扣；1.5mm面板；4mm行程；线性红轴,4颗,6颗,CHERRY MX2A-L1NN 3针 红轴,https://www.cherry.de/en-us/product/mx2a-red,两电气针直接接线；不是光轴/磁轴/矮轴；焊后最低点Z>=8.5
+KC1-KC3,键帽,确认尺寸或试配后采购,米白空白1U键帽,DSA类矮款,MX十字口；同一高度；外裙边<=18x18；模型壳高参考7.8mm,3颗,4颗,DSA 1U 空白 米白 单颗 MX,键帽散买渠道,全行程不碰壳；不买OEM/SA高键帽
+KC4,键帽,与米白同系列；试配后采购,陶土橙空白1U键帽,与KC1-KC3同系列同高度,MX十字口；外裙边<=18x18；模型壳高参考7.8mm,1颗,2颗,DSA 1U 空白 陶土橙 单颗 MX,键帽散买渠道,不要混用不同高度；全行程须实测
+ENC1,电子件,按料号采购,带按压旋转编码器,Bourns PEC11R-4215F-S0024,24格/24脉冲；Ø6 D轴；轴15mm；套筒5mm；M7x0.75,1颗,2颗,PEC11R-4215F-S0024,https://www.digikey.com/en/products/detail/bourns-inc/PEC11R-4215F-S0024/4499665,原厂不建议长时间手焊；不可直接替换为KY-040/20mm轴/花轴/无套筒EC11
+NUT1,随附件,随编码器附送,编码器安装螺母和垫片,Bourns原配,螺母对边10±0.5；厚2±0.2；垫片外径12±0.3；厚0.5,1套,随每颗编码器1套,PEC11R 原配 螺母 垫片,https://www.bourns.com/docs/product-datasheets/pec11r.pdf,缺失才补买；M7螺纹使用10mm扳手
+SW1,电子件,按料号采购,前侧电池拨动开关,C&K / Littelfuse JS102011SAQN；立创C221660,SPDT；侧拨；SMD接片；2mm行程；本体参考9x3.6x3.5,1颗,3颗,JS102011SAQN C221660,https://item.szlcsc.com/222090.html,非通用SS12；核对公共端及ON接点；未用端绝缘；USB供电不随其关断
+USB1,线材,已有可复用,USB数据线,设备端USB-C,支持USB2.0数据；0.5-1m；细小直头,1根,1根,USB C 数据线 细头 0.5米,普通线材渠道,不能是仅充电线；插头肩部须实配前窗
+SC1-SC4,紧固件,确认规格后试拧,合盖自攻螺钉,2.0x14 塑料用自攻螺钉,十字盘头；头径<=4.0；头厚约1.3,4颗,10颗,2.0x14 十字盘头 塑料用自攻螺钉,紧固件渠道,导孔Ø1.7；不换普通M2机牙/2.2mm/沉头/16mm长；底板先清膜再安装
+SC5-SC10,紧固件,确认规格后试拧,主控及开关压板螺钉,2.0x8 塑料用自攻螺钉,十字盘头；头径<=4.0；头厚约1.3,6颗,10颗,2.0x8 十字盘头 塑料用自攻螺钉,紧固件渠道,主控压板4颗、开关压板2颗；不换普通机牙螺钉
+FT1-FT4,脚垫,确认厚度后采购,自粘圆角硅胶脚垫,7x5x1.5mm成品或同厚片材裁切,含胶总厚1.5；平贴底面,4个,8个或最小包,硅胶脚垫 7x5x1.5 自粘 圆角,脚垫/硅胶片渠道,四片同厚；与螺钉孔分离，维修无需剥脚垫
+W1,接线辅料,采购或复用,柔软多股绝缘线,28-30AWG镀锡铜软线,5色；外径约0.8-1.0mm,合计约1m,5色合计约2m,28AWG 多股 镀锡铜 细外径 软线,电子辅料渠道,不买铜包铝/硬单芯/粗杜邦线
+W2,接线辅料,采购或复用,薄壁热缩管,2:1；内径1.0/1.5/2.0mm,焊前套入；防焊点短路,若干短段,各少量,薄壁 热缩管 2比1 1mm 1.5mm 2mm,电子辅料渠道,按焊点实际直径选档
+P1,绝缘辅料,确认含胶总厚后采购,主控支点绝缘贴,PET背胶总厚0.25mm,4小片；各约1.0x1.1mm；托PCB空角,4小片,10x10mm小料1片,PET 绝缘 背胶 总厚 0.25mm,绝缘片材渠道,不换0.5-1mm泡棉；不得遮挡背面BAT焊盘
+T1,固定辅料,采购或复用,聚酰亚胺胶带,Kapton薄款宽3-5mm,总厚约0.05-0.08mm；固定线束,少量,1小卷,Kapton 聚酰亚胺胶带 5mm 薄款,电子辅料渠道,不勒紧电池
+T2,固定辅料,可选,细绝缘软绑线,外径0.5-0.8mm,穿过Ø2.2走线孔,3处,少量,细绝缘软绑线 0.5mm,辅料渠道,可用Kapton胶带替代
+BAT1,电池套件,无线版选配,带保护锂聚合物电池成品包,30x40x4mm受保护成品包,1S 3.7V/4.20V；允许>=50mA充电；成品含PCM包胶<=30x40x4mm,无线版1个；USB版可不装,1个,聚合物锂电池 带保护板 成品30x40x4mm,电池供应商（索取成品尺寸公差图）,40mm边横放；不得仅凭403040裸芯编号下单
+PET1,电池套件,装电池时必需,电池绝缘隔片,PET 42x32x0.5mm 四角R1,按hardware/drawings/Mini4-battery-insulator.svg 100%裁切,1片,0.5mm厚10x10cm小张,PET 绝缘片 0.5mm,片材渠道,严禁使用导电片；不压电池
+PAD1,电池套件,装电池时必需,电池底部可移除胶垫,含胶总厚0.5mm,小面积固定,1小片,最小包,可移除 双面胶垫 0.5mm,胶材渠道,不加厚；保持电池上方自由空间
+J1,电池套件,可选,两芯带线对接连接器,与电池原插头匹配,可选；直连引线则不买,可选1对,1对,按电池实际插头型号配对,电池供应商配套,用万用表核对极性
+CASE1,打印件,试配后制作,上盖,Mini4-top.stl,PETG暖灰；0.16-0.20层高；>=4道壁,1件,1件,Mini4-top.stl,hardware/stl/parts/Mini4-top.stl,外表面朝打印平台；含一体安装座
+CASE2,打印件,试配后制作,底盖,Mini4-base.stl,PETG暖灰；0.20层高；关闭支撑；>=3道壁,1件,1件,Mini4-base.stl,hardware/stl/parts/Mini4-base.stl,平底朝下；装配前捅破四处0.2mm孔膜恢复Ø2.3通孔
+KNOB1,打印件,轴孔试配后制作,旋钮,Mini4-knob.stl,PETG深灰绿；Ø20x13.8；Ø6 D轴,1件,1件,Mini4-knob.stl,hardware/stl/parts/Mini4-knob.stl,按压到底不擦壳
+CL1,打印件,试配后制作,主控压板,Mini4-controller-retainer.stl,PETG；配4颗2.0x8自攻和4片0.25绝缘贴,1件,1件,Mini4-controller-retainer.stl,hardware/stl/parts/Mini4-controller-retainer.stl,PCB接触侧朝平台；不压背面元件及BAT焊盘
+CL2,打印件,试配后制作,开关压板,Mini4-switch-retainer.stl,PETG；配2颗2.0x8自攻,1件,1件,Mini4-switch-retainer.stl,hardware/stl/parts/Mini4-switch-retainer.stl,平整外侧朝平台，背部挡齿朝上
+COUPON1,打印试配件,优先打印,面板孔/螺钉试配片,Mini4-coupon.stl,同壳体材料/工艺,不装机,先打1件,Mini4-coupon.stl,hardware/stl/fit-coupons/Mini4-coupon.stl,检验MX轴卡扣、M7套筒与M2螺钉
+COUPON2,打印试配件,优先打印,旋钮D轴试配块,Mini4-shaft-coupon.stl,同旋钮材料/工艺；-0.1/0/+0.1三孔,不装机,先打1件,Mini4-shaft-coupon.stl,hardware/stl/fit-coupons/Mini4-shaft-coupon.stl,检验D轴松紧配合
+COUPON3,打印试配件,优先打印,主控局部试配片,Mini4-controller-fit.stl,同壳体材料/工艺,不装机,先打1件,Mini4-controller-fit.stl,hardware/stl/fit-coupons/Mini4-controller-fit.stl,配合主控压板检查XIAO与USB开口
+COUPON4,打印试配件,优先打印,开关局部试配片,Mini4-switch-fit.stl,同壳体材料/工艺,不装机,先打1件,Mini4-switch-fit.stl,hardware/stl/fit-coupons/Mini4-switch-fit.stl,配合开关压板检查JS102011SAQN与拨杆窗

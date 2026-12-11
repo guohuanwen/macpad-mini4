@@ -1,0 +1,5 @@
+name: zmk-keyboard-macpad-mini4
+build:
+  settings:
+    board_root: .
+    dts_root: .

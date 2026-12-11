@@ -1,0 +1,14 @@
+/* SPDX-License-Identifier: MIT */
+#include <physical_layouts.dtsi>
+
+/ {
+    mini4_layout: mini4_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Mini4 2x2 + Knob Press";
+        keys = <&key_physical_attrs 100 100   0   0 0 0 0>,
+               <&key_physical_attrs 100 100 100   0 0 0 0>,
+               <&key_physical_attrs 100 100   0 100 0 0 0>,
+               <&key_physical_attrs 100 100 100 100 0 0 0>,
+               <&key_physical_attrs 100 100 230 100 0 0 0>;
+    };
+};

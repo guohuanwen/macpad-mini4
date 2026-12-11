@@ -1,0 +1,62 @@
+name: Build ZMK Firmware
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "firmware/**"
+      - ".github/workflows/build.yml"
+  pull_request:
+    paths:
+      - "firmware/**"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: zmkfirmware/zmk-build-arm:3.5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare isolated west workspace
+        run: |
+          mkdir -p /tmp/zmk-ws/config
+          cp firmware/west.yml /tmp/zmk-ws/config/west.yml
+
+      - name: Cache west modules
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/zmk-ws/zmk
+            /tmp/zmk-ws/zephyr
+            /tmp/zmk-ws/modules
+          key: zmk-v0.3-${{ hashFiles('firmware/west.yml') }}
+
+      - name: Init and update west workspace
+        working-directory: /tmp/zmk-ws
+        run: |
+          if [ ! -d .west ]; then
+            west init -l config
+          fi
+          west update --narrow --fetch-opt=--depth=1
+          west zephyr-export
+
+      - name: Build MacPad Mini4 ZMK Studio firmware
+        working-directory: /tmp/zmk-ws/zmk
+        run: |
+          west build -p always -s app -d /tmp/zmk-ws/build -b seeeduino_xiao_ble \
+            -S studio-rpc-usb-uart -- \
+            "-DZMK_EXTRA_MODULES=${GITHUB_WORKSPACE}/firmware" \
+            -DSHIELD=macpad_mini4
+          mkdir -p /tmp/zmk-ws/artifacts
+          cp /tmp/zmk-ws/build/zephyr/zmk.uf2 /tmp/zmk-ws/artifacts/MacPad-Mini4-ZMK-Studio.uf2
+          (cd /tmp/zmk-ws/artifacts && sha256sum MacPad-Mini4-ZMK-Studio.uf2 > SHA256SUMS.txt)
+
+      - name: Upload firmware artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MacPad-Mini4-ZMK-Studio-uf2
+          path: /tmp/zmk-ws/artifacts/

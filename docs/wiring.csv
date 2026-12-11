@@ -1,0 +1,17 @@
+起点,终点,说明
+K1.1,D1,Top-left key signal (input with pull-up)
+K2.1,D0,Top-right key signal (input with pull-up)
+K3.1,D3,Bottom-left key signal (input with pull-up)
+K4.1,D2,Bottom-right key signal (input with pull-up)
+K1.2,GND,Common ground
+K2.2,GND,Common ground
+K3.2,GND,Common ground
+K4.2,GND,Common ground
+ENC1.A,D8,Quadrature A
+ENC1.B,D9,Quadrature B
+ENC1.C,GND,"Encoder common, NOT 3V3"
+ENC1.SW1,D10,Encoder push signal (input with pull-up)
+ENC1.SW2,GND,Encoder push common ground
+BAT1.+,SW1.COM,Optional battery positive
+SW1.ON,U1.BAT+,Optional switched battery positive
+BAT1.-,U1.BAT-,Optional battery negative

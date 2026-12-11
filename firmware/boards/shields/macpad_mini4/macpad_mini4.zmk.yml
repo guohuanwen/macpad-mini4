@@ -1,0 +1,7 @@
+file_format: "1"
+id: macpad_mini4
+name: MacPad Mini4
+type: shield
+url: https://github.com/guohuanwen/macpad-mini4
+requires: [seeed_xiao]
+features: [keys, encoder, studio]

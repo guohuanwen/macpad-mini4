@@ -1,0 +1,24 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build & firmware outputs (publish compiled UF2 / STL zips in GitHub Releases)
+build/
+*.uf2
+*.hex
+*.elf
+*.map
+*.log
+*.zip
+*.3mf
+*.gcode
